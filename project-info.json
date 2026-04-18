@@ -11,12 +11,13 @@
   },
   "vercel": {
     "projectId": "prj_f1rUYlOj9kjQ3cRcEC6KCZ5N6mZB",
-    "url": "unstoppable-product-creation-g9ot7nqa2.vercel.app"
+    "url": "unstoppable-product-creation.vercel.app",
+    "deploymentUrl": "unstoppable-product-creation-r0q3383uk.vercel.app"
   },
   "vsl": {
     "type": "youtube",
     "url": "https://www.youtube.com/embed/EYNS_1K6kxE?si=C9VrA9fZEGQZbKOs"
   },
-  "deployedAt": "2026-04-08",
+  "deployedAt": "2026-04-18",
   "status": "live"
 }
