@@ -1,0 +1,22 @@
+{
+  "projectName": "unstoppable-product-creation",
+  "cleanedName": "unstoppable-product-creation",
+  "productName": "Unstoppable Product Creation",
+  "price": "$47",
+  "github": {
+    "owner": "smithmarketing2",
+    "repo": "unstoppable-product-creation",
+    "fullName": "smithmarketing2/unstoppable-product-creation",
+    "visibility": "public"
+  },
+  "vercel": {
+    "projectId": "prj_f1rUYlOj9kjQ3cRcEC6KCZ5N6mZB",
+    "url": "unstoppable-product-creation-g9ot7nqa2.vercel.app"
+  },
+  "vsl": {
+    "type": "youtube",
+    "url": "https://www.youtube.com/embed/EYNS_1K6kxE?si=C9VrA9fZEGQZbKOs"
+  },
+  "deployedAt": "2026-04-08",
+  "status": "live"
+}
